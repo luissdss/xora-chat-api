@@ -1,0 +1,83 @@
+XORA — Agencia de Automatización e Inteligencia Artificial
+
+XORA es una agencia especializada en implementar soluciones de inteligencia artificial y automatización para empresas de cualquier tamaño y sector. Ayudamos a los negocios a trabajar de forma más inteligente: ahorrando tiempo, reduciendo errores y creciendo sin necesidad de aumentar el equipo.
+
+Lo que nos diferencia de otras agencias es que no vendemos plantillas ni soluciones genéricas. Cada proyecto lo construimos desde cero adaptándonos a las necesidades reales de cada cliente, su sector, sus procesos y sus objetivos.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SERVICIOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. CHATBOTS E IA CONVERSACIONAL
+
+Diseñamos e implementamos asistentes virtuales inteligentes que atienden a tus clientes en cualquier canal: web, WhatsApp, Instagram o cualquier otra plataforma. Nuestros chatbots no son bots simples de respuestas predefinidas — están impulsados por IA y son capaces de mantener conversaciones naturales, responder preguntas complejas, gestionar reservas, cualificar leads y mucho más.
+
+Disponibles 24 horas al día, 7 días a la semana, sin pausas y sin cometer errores por cansancio.
+
+2. AUTOMATIZACIÓN DE PROCESOS
+
+Identificamos las tareas repetitivas que consumen el tiempo de tu equipo y las automatizamos. Desde enviar emails automáticos y actualizar bases de datos, hasta gestionar pedidos, generar informes o notificar al equipo de tareas pendientes.
+
+Trabajamos con herramientas como n8n, Make (Integromat) y otras plataformas de automatización para construir flujos de trabajo que funcionan solos, en segundo plano, mientras tú te concentras en lo que importa.
+
+3. INTEGRACIÓN DE SISTEMAS
+
+Si tu empresa usa varias herramientas que no se hablan entre sí (CRM, email, redes sociales, calendarios, ERP, tienda online...) nosotros las conectamos. Los datos fluyen automáticamente de un sistema a otro, eliminando el trabajo manual de copiar y pegar información entre plataformas.
+
+4. CONSULTORÍA DE IA
+
+No todas las empresas saben por dónde empezar con la inteligencia artificial. Analizamos tu negocio en profundidad, identificamos dónde la IA puede generar más valor y diseñamos una hoja de ruta clara y realista para implementarla paso a paso. Sin tecnicismos, sin promesas vacías.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+¿PARA QUÉ TIPO DE EMPRESA TRABAJAMOS?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+XORA trabaja con empresas de cualquier tamaño y sector: pequeños negocios locales, startups, empresas medianas y grandes corporaciones. No importa si tienes 2 empleados o 200 — si tienes procesos que mejorar y quieres aprovechar la IA, podemos ayudarte.
+
+Algunos sectores con los que trabajamos habitualmente: hostelería y restauración, comercio y e-commerce, salud y bienestar, servicios profesionales (abogados, consultores, asesores), inmobiliario, eventos y entretenimiento, educación y formación.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+¿CÓMO TRABAJAMOS?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nuestro proceso es simple y transparente:
+
+Paso 1 — Análisis: Nos reunimos contigo (sin coste) para entender tu negocio, tus retos y lo que quieres conseguir.
+
+Paso 2 — Propuesta: Diseñamos una solución a medida y te presentamos exactamente qué se va a hacer, cómo y en cuánto tiempo.
+
+Paso 3 — Implementación: Construimos la solución. Tú eres informado en cada fase del proceso.
+
+Paso 4 — Entrega y soporte: Entregamos la solución funcionando, te explicamos cómo usarla y nos quedamos disponibles para cualquier ajuste.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PREGUNTAS FRECUENTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¿Necesito conocimientos técnicos para usar las soluciones de XORA?
+No. Todo lo que construimos está pensado para que cualquier persona pueda usarlo sin formación técnica. Además, te acompañamos en el proceso de adopción.
+
+¿Cuánto tiempo tarda en estar listo un proyecto?
+Depende del alcance, pero los primeros resultados suelen verse en cuestión de semanas, no meses. Para proyectos más sencillos como un chatbot web, el tiempo puede ser de pocos días.
+
+¿La IA puede reemplazar a mi equipo?
+No es nuestro enfoque. La IA se encarga de las tareas repetitivas y mecánicas para que tu equipo pueda centrarse en lo que realmente importa: atender clientes, tomar decisiones y hacer crecer el negocio.
+
+¿Funcionará con las herramientas que ya uso?
+En la mayoría de los casos, sí. Parte de nuestro trabajo es integrar las nuevas soluciones con los sistemas que ya tienes, sin obligarte a cambiar todo.
+
+¿Qué pasa si algo falla después de la entrega?
+Ofrecemos soporte continuo. No desaparecemos una vez que el proyecto está entregado.
+
+¿Tengo que pagar por la consulta inicial?
+No. La primera reunión de análisis es completamente gratuita y sin compromiso.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CONTACTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Web: xoraagencia.com
+Email: help@xoraagencia.com
+Instagram: @xoraagencia
+
+Para consultas, presupuestos o simplemente para saber más sobre cómo podemos ayudarte, escríbenos sin compromiso. Respondemos en menos de 24 horas.
